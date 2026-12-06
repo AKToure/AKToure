@@ -1,16 +1,28 @@
 # Alpha Kabinet TOURE
 
-Founder & CEO at [Noether Meridian](https://noethermeridian.com).
+**Founder & CEO of Noether Meridian**
 
-Computational finance, applied mathematics and high-performance computing.
+Computational Finance · Advanced Computing · Financial Technology
 
-## Research interests
+I work at the intersection of mathematics, computation and financial markets, with a focus on developing computational architectures, quantitative methodologies and financial systems.
 
-- Stochastic modelling and numerical methods
-- Derivatives and financial engineering
-- Advanced computing and computational architectures
-- Systematic investing and financial market infrastructure
+### Areas of interest
+
+- Computational Finance
+- High-Performance & Adaptive Computing
+- Stochastic Modelling
+- Numerical Methods & Optimization
+- Systematic Investing
+- Financial Market Infrastructure
+
+### Noether Meridian
+
+Building a financial deep-tech company focused on advancing the science, computation and infrastructure of financial markets.
+
+### Connect
+
+<a href="https://noethermeridian.com"><img src="./assets/noether-meridian.svg" width="22" alt="Noether Meridian logo" align="middle"></a> &nbsp; [Noether Meridian](https://noethermeridian.com) · [Personal Profile](https://noethermeridian.com/leadership/alpha-kabinet-toure/)
 
 ---
 
-<a href="https://noethermeridian.com"><img src="./assets/noether-meridian.svg" width="28" alt="Noether Meridian" align="middle"></a> &nbsp; [Noether Meridian](https://noethermeridian.com) · [Professional profile](https://noethermeridian.com/leadership/alpha-kabinet-toure/)
+*Mathematics. Computation. Markets.*
